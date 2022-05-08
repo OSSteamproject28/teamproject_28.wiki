@@ -1,5 +1,7 @@
 1. Create
+
 -사람이름, 부서, 출근시간, 퇴근시간을 등록한다.
+
 ![create](https://user-images.githubusercontent.com/100747281/167305742-66c894c0-6e09-46db-910f-64897a8b43df.png)
 
 
