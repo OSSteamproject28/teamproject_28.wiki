@@ -6,7 +6,9 @@
 
 
 2. Read
+
 -등록된 정보를 순서대로 나열한다.
+
 ![Read](https://user-images.githubusercontent.com/100747281/167305776-517746f3-b3c1-4a2f-b500-758021c800dd.png)
 
 
