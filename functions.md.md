@@ -3,7 +3,7 @@
 
 -사람이름, 부서, 출근시간, 퇴근시간을 등록한다.
 
-![create](https://user-images.githubusercontent.com/100747281/167305742-66c894c0-6e09-46db-910f-64897a8b43df.png)
+<img width="222" alt="create" src="https://user-images.githubusercontent.com/79921084/167649771-e847b4b3-590d-44b9-898e-6b5c9cfa8283.png">
 
 
 ## 2. Read
@@ -31,7 +31,7 @@
 
 -입력한 출근시간이 등록한 정보와 일치하는 사용자를 찾고 나열한다.
 
-
+<img width="345" alt="search 1" src="https://user-images.githubusercontent.com/79921084/167648602-a5d00842-7258-466b-939b-ccfec4c49163.png">
 
 ## 2. 퇴근시간 검색 (검색 기능2)
 
