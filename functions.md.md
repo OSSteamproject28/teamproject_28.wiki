@@ -24,7 +24,7 @@
 
 -등록된 정보 중 번호를 골라 삭제한다.
 
-![Delete](https://user-images.githubusercontent.com/100747281/167305804-d0d00fbe-eaff-423e-944a-dc71be504f60.png)
+<img width="336" alt="delete" src="https://user-images.githubusercontent.com/79921084/167650773-a865e085-89e3-426d-b889-152eaa914e99.png">
 
 ### 검색기능
 ## 1. 출근시간 검색 (검색 기능1)
