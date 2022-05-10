@@ -49,10 +49,15 @@
 
 ### 저장 & 불러오기 기능
 ## 1. save
+
 - 현재 조회되는 값들을 txt 파일로 저장한다.
+
 ## 2. load
+
 - 저장된 txt 파일을 불러온다.
 
 ### 메뉴 선택 기능
+
 -어떤 일을 수행할 것인지 선택한다.
 
+<img width="218" alt="select" src="https://user-images.githubusercontent.com/79921084/167651416-d8d21b0b-4c4f-44f4-8296-a481f182481d.png">
