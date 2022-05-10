@@ -10,14 +10,14 @@
 
 -등록된 정보를 순서대로 나열한다.
 
-![Read](https://user-images.githubusercontent.com/100747281/167305776-517746f3-b3c1-4a2f-b500-758021c800dd.png)
+<img width="287" alt="read" src="https://user-images.githubusercontent.com/79921084/167650052-1858f535-d076-49f5-b084-03a2285bc3cb.png">
 
 
 ## 3. Update
 
 -등록된 정보 중 번호를 골라 수정한다.
 
-![Update](https://user-images.githubusercontent.com/100747281/167305791-8842bcb0-4e6f-4f54-b2d0-c3b16d334987.png)
+<img width="339" alt="update" src="https://user-images.githubusercontent.com/79921084/167650331-c5d8a044-7129-4b8d-86b4-dde5531be634.png">
 
 
 ## 4. Delete
