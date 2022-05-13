@@ -1,6 +1,7 @@
 # CRUD
 ## 1. Create
 
+- int addPerson(Person p[],int count);
 - 사람이름, 부서, 출근시간, 퇴근시간을 등록한다.
 
 <img width="222" alt="create" src="https://user-images.githubusercontent.com/79921084/167649771-e847b4b3-590d-44b9-898e-6b5c9cfa8283.png">
@@ -8,6 +9,7 @@
 
 ## 2. Read
 
+- void listPerson(Person p[],int count);
 - 등록된 정보를 순서대로 나열한다.
 
 <img width="287" alt="read" src="https://user-images.githubusercontent.com/79921084/167650052-1858f535-d076-49f5-b084-03a2285bc3cb.png">
@@ -15,6 +17,7 @@
 
 ## 3. Update
 
+- int updatePerson(Person p[]);
 - 등록된 정보 중 번호를 골라 수정한다.
 
 <img width="339" alt="update" src="https://user-images.githubusercontent.com/79921084/167650331-c5d8a044-7129-4b8d-86b4-dde5531be634.png">
@@ -22,6 +25,7 @@
 
 ## 4. Delete
 
+- int deletePerson(Person p[],int num);
 - 등록된 정보 중 번호를 골라 삭제한다.
 
 <img width="336" alt="delete" src="https://user-images.githubusercontent.com/79921084/167650773-a865e085-89e3-426d-b889-152eaa914e99.png">
