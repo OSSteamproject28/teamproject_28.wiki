@@ -48,18 +48,30 @@
 
 - 입력한 이름이 등록한 정보와 일치하는 사용자를 찾고 나열한다.
 
+![select3_이름검색](https://user-images.githubusercontent.com/100747281/168480880-82fc0847-1fe6-4f5f-806f-094f24a3ccba.png)
+
+
 ## 4. 부서 검색(검색 기능4)
 
 - 입력한 부서명이 등록한 정보와 일치하는 사용자를 찾고 나열한다.
+
+![select4_부서검색](https://user-images.githubusercontent.com/100747281/168480917-e34468e9-108b-47cb-8fa2-6d0a400c13e7.png)
+
 
 # 저장 & 불러오기 기능
 ## 1. save
 
 - 현재 조회되는 값들을 txt 파일로 저장한다.
 
+![savedata](https://user-images.githubusercontent.com/100747281/168480938-4e56c2c0-34ad-4cea-a008-28507e0f4df0.png)
+
+
 ## 2. load
 
 - 저장된 txt 파일을 불러온다.
+
+![load](https://user-images.githubusercontent.com/100747281/168480952-59622985-fdf0-4022-bbbb-bad05e2a2218.png)
+
 
 # 메뉴 선택 기능
 
